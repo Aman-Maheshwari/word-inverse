@@ -35,7 +35,7 @@ A Spring Boot REST service that reverses each word in a sentence character-by-ch
 
 ```bash
 # 1. Enter the project directory
-cd wordInverter
+cd interview
 
 # 2. Run the app
 ./mvnw spring-boot:run
