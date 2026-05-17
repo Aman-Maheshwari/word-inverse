@@ -26,19 +26,24 @@ A Spring Boot REST service that reverses each word in a sentence character-by-ch
 
 ---
 
-## Running Locally
+## Getting Started
 
 ### Prerequisites
 - Java 17+
+- Git
 
-### Steps
+### Clone and Run
 
 ```bash
-# 1. Enter the project directory
-cd interview
+# 1. Clone the repository
+git clone https://github.com/amanmaheshwari816/word-inverse.git
 
-# 2. Run the app
+# 2. Enter the project directory
+cd word-inverse
+
+# 3. Run the app (no Maven installation needed — wrapper is included)
 ./mvnw spring-boot:run
+# On Windows: mvnw.cmd spring-boot:run
 
 # App starts on http://localhost:8080
 ```
